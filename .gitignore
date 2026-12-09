@@ -7,6 +7,11 @@
 node_modules/
 vendor/
 
+# Deployment configuration
+/apache/
+/nginx/
+/docker-compose.production.yml
+
 # Build output and caches
 frontend/.next/
 frontend/out/
