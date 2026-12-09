@@ -1,2 +1,0 @@
-FROM nginx:1.27-alpine
-COPY backend/public /var/www/html/public
