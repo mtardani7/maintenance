@@ -1,0 +1,30 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build output and caches
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+backend/bootstrap/cache/*.php
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*.php
+
+# Logs and test artifacts
+*.log
+backend/.phpunit.result.cache
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.fleet/
+.nova/
+.zed/

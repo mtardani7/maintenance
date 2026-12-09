@@ -15,6 +15,8 @@ use App\Http\Controllers\AttachmentController;
 use App\Http\Controllers\ReportsController;
 use Illuminate\Support\Facades\Route;
 
+route::get('/user-list', [AdminUserController::class, 'index']);
+
 Route::post('/login', [AuthController::class, 'login']);
 Route::middleware('auth:sanctum')->get('/me', [AuthController::class, 'me']);
 Route::middleware('auth:sanctum')->post('/logout', [AuthController::class, 'logout']);
